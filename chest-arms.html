@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge: Chest and Arms</title>
+<style>
+:root{--coal:#17191f;--steel:#232732;--text:#eef0f4;--dim:#a3a9b8;--heat:#ffb13b;--done:#4fd1a5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--coal);color:var(--text);font:16px/1.45 system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:20px 16px 110px}
+h1{margin:0;font-size:2rem;font-weight:800}
+p{color:var(--dim);margin:6px 0 16px}
+#bar{height:10px;background:var(--steel);margin-bottom:20px}
+#fill{height:100%;width:0;background:var(--heat);transition:width .3s}
+section{background:var(--steel);padding:14px;margin-bottom:10px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+h2{margin:0;font-size:1.1rem}
+small{color:var(--dim);display:block;margin:2px 0 10px}
+.sets{display:flex;gap:8px}
+button{font:inherit;color:inherit;background:transparent;border:2px solid #545b6c;padding:10px;cursor:pointer}
+.sets button{flex:1}
+.sets button[aria-pressed="true"]{background:var(--done);border-color:var(--done);color:#0f1a16;font-weight:700}
+button:focus-visible{outline:3px solid var(--heat)}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--steel);border-top:3px solid var(--heat);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;max-width:480px;margin:auto}
+#time{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>Chest and arms</h1>
+<p>Warm up for 5 minutes. Train 2–3 times a week, with a rest day between. Stop if a joint hurts.</p>
+<div id="bar"><div id="fill"></div></div>
+<div id="list"></div>
+<button id="reset">Reset today’s sets</button>
+</main>
+<footer><span>Rest <span id="time">1:15</span></span><button id="skip">Stop timer</button></footer>
+<script src="chest-arms.js"></script>
+</body>
+</html>
